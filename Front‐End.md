@@ -25,4 +25,3 @@ Durante o desenvolvimento, foram utilizadas bibliotecas modernas e amplamente ad
 - **Axios**: Realiza chamadas HTTP para a API de maneira simples e eficiente.
 - **AsyncStorage**: Permite o **armazenamento local** de dados persistentes, como tokens de autenticação.
 - **React Native Vector Icons**: Biblioteca de ícones que oferece uma grande variedade de estilos visuais.
-- **React Native Paper** (opcional): Fornece **componentes prontos com design Material Design**, agilizando o desenvolvimento de interfaces modernas.
