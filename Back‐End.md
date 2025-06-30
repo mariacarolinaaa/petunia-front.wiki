@@ -1,16 +1,11 @@
 O back-end do aplicativo Petúnia Boards foi desenvolvido com foco em escalabilidade, segurança, e boa integração com o front-end mobile. Ele segue os princípios da arquitetura RESTful, oferecendo endpoints bem definidos, seguros e eficientes para todas as operações da aplicação, como autenticação, gerenciamento de usuários, produtos, pedidos e carrinho de compras.
 
 ***
-### Framework Principal
-O sistema foi construído com Spring Boot, um dos frameworks Java mais populares e robustos para aplicações web. Ele permite desenvolvimento rápido com mínima configuração inicial, além de oferecer suporte a padrões modernos de desenvolvimento como:
+### Microservices
+O sistema foi construído com Spring Boot, um dos frameworks Java mais populares e robustos para aplicações web. Ele permite desenvolvimento rápido com mínima configuração inicial, além de oferecer suporte a padrões modernos de desenvolvimento como: Inversão de Controle (IoC), Injeção de Dependência, Arquitetura em camadas (Controller, Service, Repository)
 
-* Inversão de Controle (IoC)
+> ![image](https://github.com/user-attachments/assets/7f364f57-2458-4d7f-b7c7-7c93d49d312a)
 
-* Injeção de Dependência
-
-* Arquitetura em camadas (Controller, Service, Repository)
-
-* Essas práticas promovem um código mais limpo, modular e de fácil manutenção.
 
 ***
 ### Segurança do Aplicativo
